@@ -1783,8 +1783,6 @@ async def query_runner(
                         name.replace("\u0001", "")
                         .replace("\t", "")
                         .replace(r"\N", "")
-                        .encode("raw_unicode_escape")
-                        .decode("unicode_escape")
                         .strip()
                     )
                     return {
